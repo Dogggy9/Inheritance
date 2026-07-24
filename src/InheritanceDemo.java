@@ -17,7 +17,7 @@ class Animal {
 
 // Производный класс Dog (наследует Animal)
 class Dog extends Animal {
-    private String breed;
+    private final String breed;
 
     public Dog(String name, String breed) {
         super(name);  // Вызов конструктора базового класса
